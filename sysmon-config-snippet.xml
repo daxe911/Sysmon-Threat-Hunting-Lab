@@ -1,0 +1,10 @@
+<Sysmon schemaversion="4.50">
+  <HashAlgorithms>md5</HashAlgorithms>
+  <EventFiltering>
+    <NetworkConnect onmatch="include">
+      <Image condition="contains">msedge.exe</Image>
+      <Image condition="contains">chrome.exe</Image>
+           <Image condition="end with">ssh.exe</Image>
+    </NetworkConnect>
+  </EventFiltering>
+</Sysmon>
